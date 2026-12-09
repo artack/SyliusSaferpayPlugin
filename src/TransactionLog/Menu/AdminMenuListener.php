@@ -15,6 +15,7 @@ final class AdminMenuListener
         $newSubmenu = $menu
             ->addChild('commerce_weavers_sylius_saferpay_plugin')
             ->setLabel('commerce_weavers_saferpay.ui.saferpay')
+            ->setLabelAttribute('icon', 'tabler:credit-card')
         ;
 
         $newSubmenu
